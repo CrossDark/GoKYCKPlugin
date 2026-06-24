@@ -1,2 +1,3 @@
 # GoKYCKPlugin
-GoKYCK参加系统
+
+GoKYCK插件系统
